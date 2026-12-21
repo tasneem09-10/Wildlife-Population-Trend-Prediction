@@ -148,10 +148,10 @@ Computer Engineering Student
 ## Dashboard Preview
 
 ### Screenshot 1
-![Dashboard Screenshot 1](screenshots/Screenshot%20%28862%29.png)
+![Dashboard Screenshot 1](Screenshot%20%28862%29.png)
 
 ### Screenshot 2
-![Dashboard Screenshot 2](screenshots/Screenshot%20%28863%29.png)
+![Dashboard Screenshot 2](Screenshot%20%28863%29.png)
 
 ### Screenshot 3
-![Dashboard Screenshot 3](screenshots/Screenshot%20%28864%29.png)
+![Dashboard Screenshot 3](Screenshot%20%28864%29.png)
