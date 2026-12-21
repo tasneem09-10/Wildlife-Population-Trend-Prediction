@@ -1,0 +1,20 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Environment files
+.env
+
+# Original restricted dataset
+data/LPD_2026.1_public.csv
+
+# Model files
+outputs/
+
+# Temporary files
+*.log
+.DS_Store
