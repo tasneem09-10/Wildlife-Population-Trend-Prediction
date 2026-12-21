@@ -144,3 +144,7 @@ Use, distribution, and publication of data-derived products must follow the prov
 ## Author
 
 Computer Engineering Student
+
+## Dashboard Preview
+
+![Wildlife Conservation Dashboard](screenshots/wildlife-dashboard.png)
